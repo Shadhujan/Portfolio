@@ -29,6 +29,7 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import BlogCarousel from "./components/BlogCarousel";
 import ContactSection from "./components/ContactSection";
+import EngineeringWorkflow from "./components/EngineeringWorkflow";
 
 // Removed SkillMorphBlob component as it is replaced by SkillBubbles
 
@@ -265,6 +266,8 @@ export default function HomePage() {
              </div>
           </div>
         </section>
+
+        <EngineeringWorkflow />
 
         {/* Projects */}
         <section id="projects" className="border-b border-slate-900">
