@@ -41,7 +41,10 @@ export default function EngineeringWorkflow() {
             href={aboutData.resumePath}
             className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-md px-1 font-semibold text-emerald-300 underline decoration-emerald-500/80 underline-offset-4 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-300"
           >
-            View my CV <span aria-hidden="true">↗</span>
+            View my CV
+            <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" className="size-4">
+              <path d="M4 12 12 4M5 4h7v7" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
           </a>
         </div>
         <div className="min-w-0 overflow-hidden rounded-2xl border border-emerald-800/80 bg-[#08130f]">
