@@ -2,13 +2,12 @@
 
 export const aboutData = {
   name: "Shadhujan Jeyachandran",
-  role: "Full Stack Developer (.NET • React • Next.js)",
+  role: "Software Engineer (.NET • React • Next.js)",
   location: "Colombo, Sri Lanka",
+  resumePath: "/cv/Shadhujan_Jeyachandran_CV.pdf",
   summary:
-    "Hi, I’m Shadhujan Jeyachandran, a Full Stack Developer based in Colombo, Sri Lanka. I currently work as an Intern Software Engineer at M Data Zone (since April 2025).\n\n" +
-    "\n Over the past year, I transitioned from automation engineer to full-stack .NET developer; building APIs, microservices, event-driven systems, and real marketing platforms running in production. I work across .NET, C#, React, Next.js, Node.js, TypeScript, and Python (FastAPI), with strong experience in relational and NoSQL databases such as PostgreSQL, T-SQL, MongoDB, and MySQL. I’ve also worked with Selenium, OpenAI API, Blazor, Java, PHP, and Flask.\n\n" +
-    "\n My engineering journey: I began with Selenium automation then learned C# to build internal tools then became the sole backend .NET developer for a production system (implemented Clean Architecture + real APIs) then moved into microservices, building event services, RabbitMQ publishers/consumers, worker services, custom Serilog sinks, API gateways, Dockerized deployments, and metadata-driven marketing applications using Next.js + ASP.NET Core.\n\n" +
-    "\n I am fluent in English, passionate about scalable software design, and continuously improving my technical depth. Let’s connect, I’m excited to contribute to your team.",
+    "I’m a software engineer based in Colombo, Sri Lanka. At M Data Zone, I design and build React and Next.js frontends and ASP.NET Core backends. I also review technical designs and code changes across both.\n\n" +
+    "My work includes permission-aware forms, campaign workflows, secure APIs, and messaging integrations. I help take changes through testing and deployment, and build walkthroughs and automation so teammates can verify changes and take over releases.",
   education: [
     {
       degree: "BSc. (Hons) in Computer Science",

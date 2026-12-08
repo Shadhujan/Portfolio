@@ -128,7 +128,7 @@ export default function HomePage() {
                 transition={{ delay: 0.45 }}
               >
                 <a
-                  href="/cv/Shadhujan_CV_2026_Apr.pdf"
+                  href={aboutData.resumePath}
                   download
                   className="group relative inline-flex h-12 items-center justify-center overflow-hidden rounded-full bg-emerald-500 px-8 font-medium text-slate-950 transition-all duration-300 hover:bg-emerald-400 hover:scale-105 hover:shadow-[0_0_20px_rgba(16,185,129,0.4)]"
                 >
@@ -209,13 +209,13 @@ export default function HomePage() {
                         "I believe that the best code isn't just written, it's crafted. It tells a story of logic, creativity, and the relentless pursuit of efficiency."
                       </p>
                       <p className="mb-6 first-letter:float-left first-letter:text-5xl first-letter:pr-3 first-letter:text-slate-100">
-                        Hi, I’m <span className="text-slate-200 font-semibold">Shadhujan Jeyachandran</span>, a Full Stack Developer based in Colombo, Sri Lanka. I currently work as an <span className="text-emerald-400">Intern Software Engineer at M Data Zone</span> (since April 2025).
+                        Hi, I’m <span className="text-slate-200 font-semibold">Shadhujan Jeyachandran</span>, a software engineer based in Colombo, Sri Lanka. I design and build frontend and backend systems as a <span className="text-emerald-400">Software Engineer at M Data Zone</span>.
                       </p>
                       <p className="mb-6">
                         I graduated with a <strong className="text-slate-200">BSc. (Hons) in Computer Science</strong> from the University of Bedfordshire, UK (SLIIT) with <span className="text-emerald-400 font-medium">First Class Honours</span>. Prior to that, I completed my <strong className="text-slate-200">Higher Diploma in IT</strong> at SLIIT CITY UNI with a 3.30 GPA.
                       </p>
                       <p>
-                        My journey from automation to full-stack development has been driven by a singular purpose: to build systems that matter.
+                        My work spans React and Next.js interfaces, ASP.NET Core APIs, and SQL Server workflows. I review technical designs and help the team test, deploy, and hand over changes.
                       </p>
                       
                       <div className="flex justify-end mt-8">
