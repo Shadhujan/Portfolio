@@ -3,6 +3,5 @@ Allow: /
 
 Disallow: /api/
 Disallow: /gist-test/
-Disallow: /cli
 
 Sitemap: https://shadhujan.dev/sitemap.xml
